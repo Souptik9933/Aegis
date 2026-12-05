@@ -42,4 +42,3 @@ jobs:
         with:
           name: mockupi-apk
           path: mockupi/build/outputs/apk/debug/*.apk
-
