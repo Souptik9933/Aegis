@@ -1,0 +1,42 @@
+
+name: Build APKs
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build Aegis APK
+        run: gradle :app:assembleDebug
+
+      - name: Build MockUPI APK
+        run: gradle :mockupi:assembleDebug
+
+      - name: Upload Aegis APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: aegis-apk
+          path: app/build/outputs/apk/debug/*.apk
+
+      - name: Upload MockUPI APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: mockupi-apk
+          path: mockupi/build/outputs/apk/debug/*.apk
