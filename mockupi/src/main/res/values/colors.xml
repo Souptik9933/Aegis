@@ -1,0 +1,8 @@
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB3FFFFFF</color>
+    <color name="glass_fill">#14FFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="aegis_accent">#FF00E5B0</color>
+    <color name="ic_launcher_background">#FF10102A</color>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <color name="aegis_primary">#FF7C5CFF</color>
+    <color name="aegis_accent">#FF00E5B0</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB3FFFFFF</color>
+    <color name="glass_fill">#14FFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="glass_btn_fill">#22FFFFFF</color>
+    <color name="red">#FFFF5C7A</color>
+    <color name="amber">#FFFFB454</color>
+    <color name="green">#FF3DDC97</color>
+    <color name="ic_launcher_background">#FF10102A</color>
+    <color name="nav_checked">#FFFFFFFF</color>
+    <color name="nav_unchecked">#80FFFFFF</color>
+</resources>

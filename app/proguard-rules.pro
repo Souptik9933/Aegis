@@ -1,0 +1,4 @@
+-keep class org.vosk.** { *; }
+-keep class org.bouncycastle.** { *; }
+-keep class com.tom_roush.** { *; }
+-keep class com.hackathon.aegis.** { *; }

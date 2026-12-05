@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-06",
+  "note": "Sample verified-caller registry for the hackathon demo. Government helplines are real; bank entries are samples to be replaced with an officially sourced, re-signed list before production use.",
+  "entries": [
+    {"name": "National Cyber Crime Helpline", "number": "1930", "type": "government"},
+    {"name": "Emergency Response (All India)", "number": "112", "type": "government"},
+    {"name": "Police Control Room", "number": "100", "type": "government"},
+    {"name": "Women Helpline", "number": "181", "type": "government"},
+    {"name": "Rail Madad (Indian Railways)", "number": "139", "type": "government"},
+    {"name": "Sample Bank Fraud Helpline A", "number": "18002664343", "type": "bank"},
+    {"name": "Sample Bank Fraud Helpline B", "number": "18001234", "type": "bank"},
+    {"name": "Sample UPI Fraud Desk", "number": "18001211212", "type": "bank"}
+  ]
+}

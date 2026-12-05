@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.AegisMock" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/aegis_accent</item>
+        <item name="android:windowBackground">@drawable/window_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

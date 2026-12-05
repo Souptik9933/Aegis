@@ -1,0 +1,13 @@
+<resources>
+    <string name="mock_title">MockUPI</string>
+    <string name="mock_sub">Demo payment app — no real money moves</string>
+    <string name="paying_label">Paying</string>
+    <string name="mock_amount">₹50,000</string>
+    <string name="mock_payee">to National Investigations Dept</string>
+    <string name="mock_pay_btn">Pay ₹50,000</string>
+    <string name="mock_enter_pin">Enter UPI PIN</string>
+    <string name="mock_paying_line">Paying ₹50,000 to National Investigations Dept</string>
+    <string name="mock_done_title">Payment successful</string>
+    <string name="mock_done_sub">This was a mock payment. No real money moved.</string>
+    <string name="mock_again">Pay again</string>
+</resources>

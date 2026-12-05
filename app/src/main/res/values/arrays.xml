@@ -1,0 +1,8 @@
+<resources>
+    <string-array name="watched_packages">
+        <item>com.google.android.apps.nbu.paisa.user</item>
+        <item>net.one97.paytm</item>
+        <item>com.phonepe.app</item>
+        <item>com.hackathon.aegis.mockupi</item>
+    </string-array>
+</resources>
